@@ -5,29 +5,34 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lagoona</title>
+  <link rel="stylesheet" href="../css/normalize.css">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 
 <body>
 
-  <header class="header">
+  <header class="header section-offset">
 
     <div class="container">
 
-      <div class="header-top-section">
-        <a href="#" class="header-logo">
-          <img src="../img/logo.png" class="header-logo" alt="Лагуна - сеть отелей">
-        </a>
-        <a href="tel:+74953225448" class="header-phone">
-          +7 495 322-54-48
-        </a>
+      <div class="header-top-section flex">
+        <div class="group-link-logo flex">
+          <a href="#" class="header-logo">
+            <img src="../img/logo.png" alt="Лагуна - сеть отелей">
+          </a>
+          <a href="tel:+74953225448" class="header-phone">
+            +7 495 322-54-48
+          </a>
+        </div>
+
         <a href="#" class="header-top-link">
           Личный кабинет
         </a>
       </div>
 
-      <div class="header-bottom-section">
+      <div class="header-bottom-section flex">
         <nav class="header-nav">
-          <ul class="header-list">
+          <ul class="header-list list-reset flex">
             <li class="header-list-item">
               <a href="#about-us" class="header-bottom-link">
                 О нас
@@ -60,12 +65,15 @@
             </li>
           </ul>
         </nav>
-        <button class="btn first-header-btn">
-          Хочу тур
-        </button>
-        <button class="btn second-header-btn">
-          Обратный звонок
-        </button>
+        <div class="header-buttons">
+          <button class="btn first-header-btn btn-reset">
+            Хочу тур
+          </button>
+          <button class="btn second-header-btn btn-reset">
+            Обратный звонок
+          </button>
+        </div>
+
       </div>
 
     </div>
@@ -74,49 +82,52 @@
 
   <main class="main">
 
-    <section id="special-offers" class="special-offers">
+    <section id="special-offers" class="special-offers section-offset">
       <div class="container">
 
         <h2 class="section-title special-offers-title">
           Спецпредложения
         </h2>
 
-        <ul class="special-offers-items">
-          <li class="special-offers-item">
-            <article class="place-review">
-              <div class="place-review-text">
-                <h3 class="place-review-title">
-                  Мальдивские острова
-                </h3>
-                <span class="place-review-descr">
-                  от&nbsp;50 000₽
-                </span>
-                <a href="#" class="place-review-link">
-                  Подробнее
-                </a>
-              </div>
-            </article>
-          </li>
+        <ul class="special-offers-items list-reset flex">
+          <div class="group-special-items flex">
+            <li class="special-offers-item group-item group-first-item">
+              <article class="place-review">
+                <div class=" flex place-review-text">
+                  <h3 class="place-review-title">
+                    Мальдивские острова
+                  </h3>
+                  <span class="place-review-descr">
+                    от&nbsp;50 000₽
+                  </span>
+                  <a href="#" class="place-review-link">
+                    Подробнее
+                  </a>
+                </div>
+              </article>
+            </li>
 
-          <li class="special-offers-item">
-            <article class="place-review">
-              <div class="place-review-text">
-                <h3 class="place-review-title">
-                  Горящий тур на&nbsp;остров Крит
-                </h3>
-                <span class="place-review-descr">
-                  от&nbsp;30 000₽
-                </span>
-                <a href="#" class="place-review-link">
-                  Подробнее
-                </a>
-              </div>
-            </article>
-          </li>
+            <li class="special-offers-item group-item">
+              <article class="place-review">
+                <div class=" flex place-review-text">
+                  <h3 class="place-review-title">
+                    Горящий тур на&nbsp;остров Крит
+                  </h3>
+                  <span class="place-review-descr">
+                    от&nbsp;30 000₽
+                  </span>
+                  <a href="#" class="place-review-link">
+                    Подробнее
+                  </a>
+                </div>
+              </article>
+            </li>
+          </div>
 
-          <li class="special-offers-item">
+
+          <li class="special-offers-item even-item">
             <article class="place-review">
-              <div class="place-review-text">
+              <div class=" flex place-review-text">
                 <h3 class="place-review-title">
                   Номера категории люкс
                 </h3>
@@ -133,7 +144,7 @@
       </div>
     </section>
 
-    <section id="about-us" class="about-us">
+    <section id="about-us" class="about-us section-offset">
       <div class="container">
         <h2 class="section-title about-us-title">
           О нас
@@ -148,63 +159,84 @@
       </div>
     </section>
 
-    <section id="services" class="services">
+    <section id="services" class="services section-offset">
       <div class="container">
 
         <h2 class="section-title services-title">
           Услуги
         </h2>
 
-        <ul class="services-items">
+        <ul class="services-items list-reset flex">
 
           <li class="services-item">
             <article class="services-review">
-              <div class="services-text">
-                <h3 class="services-review-title">
-                  Экслюзивное обслуживание
-                </h3>
-                <p class="services-review-descr">
-                  Равным образом постоянный количественный рост и&nbsp;сфера нашей активности
-                </p>
+              <div class="services-group-image">
+
+              </div>
+              <div class="services-group-text">
+                <div class="services-text">
+                  <h3 class="services-review-title">
+                    Экслюзивное обслуживание
+                  </h3>
+                  <p class="services-review-descr">
+                    Равным образом постоянный количественный рост и&nbsp;сфера нашей активности
+                  </p>
+                </div>
+              </div>
+
+            </article>
+          </li>
+
+          <li class="services-item">
+            <article class="services-review">
+              <div class="services-group-image">
+
+              </div>
+              <div class="services-group-text">
+                <div class="services-text">
+                  <h3 class="services-review-title">
+                    Аренда банкетных залов
+                  </h3>
+                  <p class="services-review-descr">
+                    Значимость этих проблем настолько очевидна, что дальнейшее развитие различных форм
+                  </p>
+                </div>
               </div>
             </article>
           </li>
 
           <li class="services-item">
             <article class="services-review">
-              <div class="services-text">
-                <h3 class="services-review-title">
-                  Сауны, бассейны, бани, фитнес-залы
-                </h3>
-                <p class="services-review-descr">
-                  Не&nbsp;следует, однако забывать, что начало повседневной работы по&nbsp;формированию позиции
-                </p>
+              <div class="services-group-image">
+
+              </div>
+              <div class="services-group-text">
+                <div class="services-text">
+                  <h3 class="services-review-title">
+                    Сауны, бассейны, бани, фитнес-залы
+                  </h3>
+                  <p class="services-review-descr">
+                    Не&nbsp;следует, однако забывать, что начало повседневной работы по&nbsp;формированию позиции
+                  </p>
+                </div>
               </div>
             </article>
           </li>
 
           <li class="services-item">
             <article class="services-review">
-              <div class="services-text">
-                <h3 class="services-review-title">
-                  Аренда банкетных залов
-                </h3>
-                <p class="services-review-descr">
-                  Значимость этих проблем настолько очевидна, что дальнейшее развитие различных форм
-                </p>
-              </div>
-            </article>
-          </li>
+              <div class="services-group-image">
 
-          <li class="services-item">
-            <article class="services-review">
-              <div class="services-text">
-                <h3 class="services-review-title">
-                  Охраняемые автомобильные стоянки
-                </h3>
-                <p class="services-review-descr">
-                  Не&nbsp;следует, однако забывать, что начало повседневной работы по&nbsp;формированию позиции
-                </p>
+              </div>
+              <div class="services-group-text">
+                <div class="services-text">
+                  <h3 class="services-review-title">
+                    Охраняемые автомобильные стоянки
+                  </h3>
+                  <p class="services-review-descr">
+                    Не&nbsp;следует, однако забывать, что начало повседневной работы по&nbsp;формированию позиции
+                  </p>
+                </div>
               </div>
             </article>
           </li>
@@ -214,14 +246,14 @@
       </div>
     </section>
 
-    <section id="advantages" class="advantages">
+    <section id="advantages" class="advantages section-offset">
       <div class="container">
 
         <h2 class="section-title advantages-title">
           Преимущества
         </h2>
 
-        <ul class="advantages-items">
+        <ul class="advantages-items list-reset flex">
 
           <li class="advantages-item">
             <p class="advantages-descr">
@@ -276,14 +308,14 @@
       </div>
     </section>
 
-    <section id="placement" class="placement">
+    <section id="placement" class="placement section-offset">
       <div class="container">
 
         <h2 class="section-title placement-title">
           Размещение
         </h2>
 
-        <ul class="placement-items">
+        <ul class="placement-items list-reset flex">
 
           <li class="placement-item">
             <article class="placement-review">
@@ -309,10 +341,12 @@
                   Барселона, Испания
                 </span>
 
+                <button class="btn placement-review-btn btn-reset">
+                  Номера
+                </button>
+
               </div>
-              <button class="btn placement-review-btn">
-                Номера
-              </button>
+
             </article>
           </li>
 
@@ -340,10 +374,12 @@
                   Барселона, Испания
                 </span>
 
+                <button class="btn placement-review-btn btn-reset">
+                  Номера
+                </button>
+
               </div>
-              <button class="btn placement-review-btn">
-                Номера
-              </button>
+
             </article>
           </li>
 
@@ -371,10 +407,12 @@
                   Барселона, Испания
                 </span>
 
+                <button class="btn placement-review-btn btn-reset">
+                  Номера
+                </button>
+
               </div>
-              <button class="btn placement-review-btn">
-                Номера
-              </button>
+
             </article>
           </li>
 
@@ -402,10 +440,12 @@
                   Барселона, Испания
                 </span>
 
+                <button class="btn placement-review-btn btn-reset">
+                  Номера
+                </button>
+
               </div>
-              <button class="btn placement-review-btn">
-                Номера
-              </button>
+
             </article>
           </li>
 
@@ -433,10 +473,12 @@
                   Барселона, Испания
                 </span>
 
+                <button class="btn placement-review-btn btn-reset">
+                  Номера
+                </button>
+
               </div>
-              <button class="btn placement-review-btn">
-                Номера
-              </button>
+
             </article>
           </li>
 
@@ -464,10 +506,12 @@
                   Барселона, Испания
                 </span>
 
+                <button class="btn placement-review-btn btn-reset">
+                  Номера
+                </button>
+
               </div>
-              <button class="btn placement-review-btn">
-                Номера
-              </button>
+
             </article>
           </li>
 
@@ -495,10 +539,11 @@
                   Барселона, Испания
                 </span>
 
+                <button class="btn placement-review-btn btn-reset">
+                  Номера
+                </button>
+
               </div>
-              <button class="btn placement-review-btn">
-                Номера
-              </button>
             </article>
           </li>
 
@@ -526,10 +571,12 @@
                   Барселона, Испания
                 </span>
 
+                <button class="btn placement-review-btn btn-reset">
+                  Номера
+                </button>
+
               </div>
-              <button class="btn placement-review-btn">
-                Номера
-              </button>
+
             </article>
           </li>
 
