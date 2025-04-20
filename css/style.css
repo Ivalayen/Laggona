@@ -360,12 +360,48 @@ body {
   min-width: 64px;
   min-height: 66px;
   margin-bottom: 10px;
+  background-repeat: no-repeat;
 }
 
 .advantages-first-icon {
   background-image: url('../img/advantages-icon-1.svg');
   background-size: 64px 64px;
-  background-repeat: no-repeat;
+
+}
+
+.advantages-second-icon {
+  background-image: url('../img/advantages-icon-2.svg');
+  background-size: 67px 66px;
+}
+
+.advantages-third-icon {
+  background-image: url('../img/advantages-icon-3.svg');
+  background-size: 64px 66px;
+}
+
+.advantages-fourth-icon {
+  background-image: url('../img/advantages-icon-4.svg');
+  background-size: 66px 66px;
+}
+
+.advantages-fifth-icon {
+  background-image: url('../img/advantages-icon-5.svg');
+  background-size: 66px 66px;
+}
+
+.advantages-sixth-icon {
+  background-image: url('../img/advantages-icon-6.svg');
+  background-size: 64px 66px;
+}
+
+.advantages-seventh-icon {
+  background-image: url('../img/advantages-icon-7.svg');
+  background-size: 67px 66px;
+}
+
+.advantages-eighth-icon {
+  background-image: url('../img/advantages-icon-8.svg');
+  background-size: 64px 66px;
 }
 
 /* placement */
@@ -453,4 +489,22 @@ body {
 
 .placement-item:not(:nth-child(3n)) {
   margin-right: 24px;
+}
+
+.placement-last-item {
+  padding: 373px 54px 27px 54px;
+  background-image: url('../img/placement-img-9.png');
+  background-repeat: no-repeat;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 200%;
+  color: #fff;
+}
+
+.placement-review-last-descr {
+  padding-right: 16px;
+  background-image: url('../img/placement-icon.svg');
+  background-position: right center;
+  background-repeat: no-repeat;
+
 }
