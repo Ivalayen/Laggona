@@ -98,6 +98,24 @@ body {
   color: #c93;
 }
 
+.btn:focus {
+  border-color: #CC9933;
+  background-color: #CC9933;
+  color: #fff;
+}
+
+.btn:hover {
+  border-color: #CC9933;
+  background-color: #CC9933;
+  color: #fff;
+}
+
+.btn:active {
+  border-color: #A47312;
+  background-color: #A47312;
+  color: #fff;
+}
+
 /* header (top-section) */
 
 .header {
@@ -112,15 +130,59 @@ body {
   color: #666;
 }
 
+.header-phone:focus {
+  outline: 1px solid #CC9933;
+  outline-offset: 2px;
+}
+
+.header-phone:hover {
+  color: #CC9933;
+}
+
+.header-phone:active {
+  outline: none;
+  color: #A47312;
+}
+
 .header-top-link {
-  padding-left: 29px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
   font-weight: 400;
   font-size: 16px;
-  line-height: 24px;
+  /* line-height: 24px; */
   color: #c93;
-  background-image: url('../img/header-icon.svg');
-  background-position: left center;
-  background-repeat: no-repeat;
+}
+
+.header-top-link span {
+  display: inline-block;
+  margin-bottom: -3px;
+}
+
+.header-top-link svg {
+  fill: #CC9933;
+}
+
+.header-top-link:focus {
+  outline: 1px solid #CC9933;
+  outline-offset: 2px;
+}
+
+.header-top-link:hover {
+  color: #F0BF5F;
+}
+
+.header-top-link:hover svg {
+  fill: #F0BF5F;
+}
+
+.header-top-link:active {
+  outline: none;
+  color: #A47312;
+}
+
+.header-top-link:active svg{
+  fill: #CC9933;
 }
 
 .header-top-section {
@@ -152,6 +214,20 @@ body {
   font-size: 16px;
   line-height: 16px;
   color: #666;
+}
+
+.header-bottom-link:focus {
+  outline: 1px solid #CC9933;
+  outline-offset: 2px;
+}
+
+.header-bottom-link:hover {
+  color: #CC9933;
+}
+
+.header-bottom-link:active {
+  outline: none;
+  color: #A47312;
 }
 
 .first-header-btn {
@@ -622,6 +698,20 @@ body {
   color: #c93;
 }
 
+.wrapper-link:focus {
+  outline: 1px solid #CC9933;
+  outline-offset: 2px;
+}
+
+.wrapper-link:hover {
+  color: #F0BF5F;
+}
+
+.wrapper-link:active {
+  outline: none;
+  color: #A47312;
+}
+
 .wrapper-descr {
   margin: 0;
   max-width: 229px;
@@ -709,6 +799,20 @@ body {
   color: #c93;
 }
 
+.phone-link:focus {
+  outline: 1px solid #CC9933;
+  outline-offset: 2px;
+}
+
+.phone-link:hover {
+  color: #F0BF5F;
+}
+
+.phone-link:active {
+  outline: none;
+  color: #A47312;
+}
+
 .right-emails-links {
   display: flex;
   flex-direction: column;
@@ -716,6 +820,20 @@ body {
   font-size: 16px;
   line-height: 150%;
   color: #c93;
+}
+
+.email-link:focus {
+  outline: 1px solid #CC9933;
+  outline-offset: 2px;
+}
+
+.email-link:hover {
+  color: #F0BF5F;
+}
+
+.email-link:active {
+  outline: none;
+  color: #A47312;
 }
 
 .right-footer-descr {
@@ -737,17 +855,20 @@ body {
   display: block;
   width: 25px;
   height: 25px;
-  background-repeat: no-repeat;
 }
 
-.icon-sova-link {
-  background-image: url('../img/footer-social-icon-1.svg');
+.footer-icon-link svg {
+  fill: #999999;
 }
 
-.icon-ok-link {
-  background-image: url('../img/footer-social-icon-2.svg');
+.footer-icon-link:focus svg {
+  fill: #CC9933;
 }
 
-.icon-vk-link {
-  background-image: url('../img/footer-social-icon-3.svg');
+.footer-icon-link:hover svg {
+  fill: #CC9933;
+}
+
+.footer-icon-link:active svg {
+  fill: #A47312;
 }
