@@ -96,6 +96,7 @@ body {
   font-weight: 400;
   font-size: 16px;
   color: #c93;
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out, border-color 0.3s ease-in-out;
 }
 
 .btn:focus {
@@ -128,6 +129,7 @@ body {
   font-size: 20px;
   line-height: 20px;
   color: #666;
+  transition: color 0.3s ease-in-out;
 }
 
 .header-phone:focus {
@@ -150,8 +152,8 @@ body {
   gap: 7px;
   font-weight: 400;
   font-size: 16px;
-  /* line-height: 24px; */
   color: #c93;
+  transition: color 0.3s ease-in-out;
 }
 
 .header-top-link span {
@@ -161,6 +163,7 @@ body {
 
 .header-top-link svg {
   fill: #CC9933;
+  transition: fill 0.3s ease-in-out;
 }
 
 .header-top-link:focus {
@@ -214,6 +217,7 @@ body {
   font-size: 16px;
   line-height: 16px;
   color: #666;
+  transition: color 0.3s ease-in-out;
 }
 
 .header-bottom-link:focus {
@@ -328,13 +332,13 @@ body {
 }
 
 .place-review-link {
-  width: 101px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  /* width: 101px; */
   font-weight: 400;
   font-size: 16px;
   color: #f0bf5f;
-  background-image: url('../img/special-offers-icon.svg');
-  background-position: right center;
-  background-repeat: no-repeat;
 }
 
 
@@ -391,11 +395,36 @@ body {
   font-size: 20px;
   line-height: 200%;
   color: #c93;
-  background-image: url('../img/services-icon.svg');
-  background-position: right center;
-  background-repeat: no-repeat;
-  padding-right: 20px;
+  transition: color 0.3s ease-in-out;
 }
+
+.services-review-link {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.services-review-link:hover .services-review-title {
+  color: #F0BF5F;
+}
+
+.services-review-link:hover svg path {
+  stroke: #F0BF5F;
+}
+
+.services-review-link:active .services-review-title {
+  color: #A47312;
+}
+
+.services-review-link:active svg path {
+  stroke: #CC9933;
+}
+
+.services-review-link svg path{
+  stroke: #CC9933;
+  transition: stroke 0.3s ease-in-out;
+}
+
 
 .services-review-descr {
   margin: 0;
@@ -696,6 +725,7 @@ body {
   font-size: 16px;
   line-height: 150%;
   color: #c93;
+  transition: color 0.3s ease-in-out;
 }
 
 .wrapper-link:focus {
@@ -799,6 +829,10 @@ body {
   color: #c93;
 }
 
+.phone-link {
+  transition: color 0.3s ease-in-out;
+}
+
 .phone-link:focus {
   outline: 1px solid #CC9933;
   outline-offset: 2px;
@@ -820,6 +854,10 @@ body {
   font-size: 16px;
   line-height: 150%;
   color: #c93;
+}
+
+.email-link {
+  transition: color 0.3s ease-in-out;
 }
 
 .email-link:focus {
